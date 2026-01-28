@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seletor de Planos | Dev Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Ajuste fino para transições suaves */
+        .transition-all { transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans antialiased text-slate-800">
+
+    <main class="min-h-screen flex flex-col items-center justify-center p-6">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-slate-900 mb-4">Escolha seu Plano</h1>
+            <p class="text-slate-600">Soluções escaláveis para o seu próximo grande projeto.</p>
+        </header>
+
+        <div class="flex gap-4 p-1 bg-slate-200 rounded-xl mb-10">
+            <button onclick="updatePlan('basic')" id="btn-basic" class="plan-btn px-6 py-2 rounded-lg font-medium transition-all hover:bg-white/50">Básico</button>
+            <button onclick="updatePlan('pro')" id="btn-pro" class="plan-btn px-6 py-2 rounded-lg font-medium transition-all hover:bg-white/50">Pro</button>
+            <button onclick="updatePlan('premium')" id="btn-premium" class="plan-btn px-6 py-2 rounded-lg font-medium transition-all hover:bg-white/50">Premium</button>
+        </div>
+
+        <section id="plan-card" class="w-full max-w-md bg-white rounded-2xl shadow-xl shadow-slate-200/60 p-8 border border-slate-100 transition-all">
+            </section>
+    </main>
+
+    <script>
+        // Lógica virá no próximo commit
+    </script>
+</body>
+</html>
